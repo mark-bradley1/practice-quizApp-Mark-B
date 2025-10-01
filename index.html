@@ -1,64 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-        <h1>Welcome to the Quiz</h1>
+      <h1>Welcome to the Quiz</h1>
     </header>
 
     <main>
-        <div id="question-1">
-            <h2>Question 1</h2>
-            <p>Inside which HTML element do we put the JavaScript?</p>
-            <ul>
-                <li>$ltjavascript$gt</li>
-                <li>$ltscript$gt</li>
-                <li>$ltjs$gt</li>
-                <li>$ltscripting$gt</li>
-            </ul>
+      <div id="question-1">
+        <h2>Question 1</h2>
+        <p>Inside which HTML element do we put the JavaScript?</p>
+        <div class="answers">
+          <button class="answer-btn">&ltjavascript&gt</button>
+          <button class="answer-btn">&ltscript&gt</button>
+          <button class="answer-btn">&ltjs&gt</button>
+          <button class="answer-btn">&ltscripting&gt</button>
         </div>
-        <div id="question-2">
-            <h2>Question 2</h2>
-            <p>What is the correct syntax for reffering to an external script called xxx.js?</p>
-            <ul>
-                <li>$ltscript name="xxx.js"$gt</li>
-                <li>$ltscript src="xxx.js"$gt</li>
-                <li>$ltscript href="xxx.js"$gt</li>
-            </ul>
+      </div>
+      <div id="question-2">
+        <h2>Question 2</h2>
+        <p>
+          What is the correct syntax for reffering to an external script called
+          xxx.js?
+        </p>
+        <div class="answers">
+          <button class="answer-btn">&ltscript name="xxx.js"&gt</button>
+          <button class="answer-btn">&ltscript src="xxx.js"&gt</button>
+          <button class="answer-btn">&ltscript href="xxx.js"&gt</button>
         </div>
-        <div id="question-3">
-            <h2>Question 3</h2>
-            <p>How do you write "Hello World" in an alert box?</p>
-            <ul>
-                <li>msg("Hello World");</li>
-                <li>msgBox("Hello World");</li>
-                <li>alert("Hello World");</li>
-                <li>alertBox("Hello World");</li>
-            </ul>
+      </div>
+      <div id="question-3">
+        <h2>Question 3</h2>
+        <p>How do you write "Hello World" in an alert box?</p>
+        <div class="answers">
+          <button class="answer-btn">msg("Hello World");</button>
+          <button class="answer-btn">msgBox("Hello World");</button>
+          <button class="answer-btn">alert("Hello World");</button>
+          <button class="answer-btn">alertBox("Hello World");</button>
         </div>
-        <div id="question-4">
-            <h2>Question 4</h2>
-            <p>How do you write a function in JavaScript?</p>
-            <ul>
-                <li>function myFunction()</li>
-                <li>function = myFunction()</li>
-                <li>function:myFunction()</li>
-            </ul>
+      </div>
+      <div id="question-4">
+        <h2>Question 4</h2>
+        <p>How do you write a function in JavaScript?</p>
+        <div class="answers">
+          <button class="answer-btn">function myFunction()</button>
+          <button class="answer-btn">function = myFunction()</button>
+          <button class="answer-btn">function:myFunction()</button>
         </div>
-        <div id="question-5">
-            <h2>Question 5</h2>
-            <p>What is the correct way to write a JavaScript array?</p>
-            <ul>
-                <li>let colors = ["red", "green", "blue"]</li>
-                <li>let colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")</li>
-                <li>let colors = (1: "red", 2: "green", 3: "blue")</li>
-                <li>let colors = "red", "green", "blue"</li>
-            </ul>
+      </div>
+      <div id="question-5">
+        <h2>Question 5</h2>
+        <p>What is the correct way to write a JavaScript array?</p>
+        <div class="answers">
+          <button class="answer-btn">
+            let colors = ["red", "green", "blue"]
+          </button>
+          <button class="answer-btn">
+            let colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
+          </button>
+          <button class="answer-btn">
+            let colors = (1: "red", 2: "green", 3: "blue")
+          </button>
+          <button class="answer-btn">
+            let colors = "red", "green", "blue"
+          </button>
         </div>
+      </div>
+      <div id="feedback"></div>
+      <button id="next-btn">Next Question</button>
     </main>
-</body>
+  </body>
 </html>
