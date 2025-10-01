@@ -3,7 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Quiz App</title>
+    <script src="script.js" defer></script>
   </head>
   <body>
     <header>
@@ -11,67 +12,21 @@
     </header>
 
     <main>
-      <div id="question-1">
-        <h2>Question 1</h2>
-        <p>Inside which HTML element do we put the JavaScript?</p>
-        <div class="answers">
-          <button class="answer-btn">&ltjavascript&gt</button>
-          <button class="answer-btn">&ltscript&gt</button>
-          <button class="answer-btn">&ltjs&gt</button>
-          <button class="answer-btn">&ltscripting&gt</button>
+        <div>
+            <p id="question">This is where the question text will go.</p>
         </div>
-      </div>
-      <div id="question-2">
-        <h2>Question 2</h2>
-        <p>
-          What is the correct syntax for reffering to an external script called
-          xxx.js?
-        </p>
-        <div class="answers">
-          <button class="answer-btn">&ltscript name="xxx.js"&gt</button>
-          <button class="answer-btn">&ltscript src="xxx.js"&gt</button>
-          <button class="answer-btn">&ltscript href="xxx.js"&gt</button>
+        <div>
+            <button class="choice-buttons">Option 1</button>
+            <button class="choice-buttons">Option 2</button>
+            <button class="choice-buttons">Option 3</button>
+            <button class="choice-buttons">Option 4</button>
         </div>
-      </div>
-      <div id="question-3">
-        <h2>Question 3</h2>
-        <p>How do you write "Hello World" in an alert box?</p>
-        <div class="answers">
-          <button class="answer-btn">msg("Hello World");</button>
-          <button class="answer-btn">msgBox("Hello World");</button>
-          <button class="answer-btn">alert("Hello World");</button>
-          <button class="answer-btn">alertBox("Hello World");</button>
+        <div>
+            <p id="result">Find out if correct</p>
         </div>
-      </div>
-      <div id="question-4">
-        <h2>Question 4</h2>
-        <p>How do you write a function in JavaScript?</p>
-        <div class="answers">
-          <button class="answer-btn">function myFunction()</button>
-          <button class="answer-btn">function = myFunction()</button>
-          <button class="answer-btn">function:myFunction()</button>
+        <div>
+            <button id="next-question">Next Question</button>
         </div>
-      </div>
-      <div id="question-5">
-        <h2>Question 5</h2>
-        <p>What is the correct way to write a JavaScript array?</p>
-        <div class="answers">
-          <button class="answer-btn">
-            let colors = ["red", "green", "blue"]
-          </button>
-          <button class="answer-btn">
-            let colors = 1 = ("red"), 2 = ("green"), 3 = ("blue")
-          </button>
-          <button class="answer-btn">
-            let colors = (1: "red", 2: "green", 3: "blue")
-          </button>
-          <button class="answer-btn">
-            let colors = "red", "green", "blue"
-          </button>
-        </div>
-      </div>
-      <div id="feedback"></div>
-      <button id="next-btn">Next Question</button>
     </main>
   </body>
 </html>
